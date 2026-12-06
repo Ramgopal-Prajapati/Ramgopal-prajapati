@@ -16,9 +16,9 @@
 
 <br/><br/>
 
-<a href="https://ramgopal-prajapati.github.io/ramsir"><img src="https://img.shields.io/badge/🌐_Portfolio-Visit_Now-ff7139?style=for-the-badge" alt="Portfolio"/></a>
+<a href="https://ramgopal-prajapati.github.io/ramsir/"><img src="https://img.shields.io/badge/🌐_Portfolio-Visit_Now-ff7139?style=for-the-badge" alt="Portfolio"/></a>
 <a href="https://instagram.com/iamramsir"><img src="https://img.shields.io/badge/Instagram-@iamramsir-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://www.linkedin.com/in/https://www.linkedin.com/in/ramgopal-prajapati-b30237264/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:ramsirdevix@gmail.com"><img src="https://img.shields.io/badge/Email-ramsirdevix@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
 </div>
@@ -107,7 +107,7 @@ class RamSir:
 - 🚌 **Transport Management System** — for Wing Star Travels
 - 📰 **India's Real Heroes** — Django magazine-style web app
 
-> 🔗 Explore everything on my **[Portfolio](https://ramgopal-prajapati.github.io/ramsir)** or my **[Repositories](https://github.com/Ramgopal-Prajapati?tab=repositories)**.
+> 🔗 Explore everything on my **[Portfolio](https://ramgopal-prajapati.github.io/ramsir/)** or my **[Repositories](https://github.com/Ramgopal-Prajapati?tab=repositories)**.
 
 </details>
 
